@@ -1,0 +1,20 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Na Régua Barber Shop</title><link rel="stylesheet" href="style.css"></head><body>
+<header><b>NA RÉGUA <small>BARBER SHOP</small></b><nav><a href="#precos">Preços</a><a href="#horarios">Horários</a><a href="#agendamento">Agendar</a><a href="admin.html">Painel</a></nav></header>
+<main><section class="hero"><div><i>NARLEM GABRY</i><h1>ESTILO É<br>ATITUDE.</h1><p>Cuidado que transforma. Confiança que fica.</p><a class="btn" href="#agendamento">Agendar horário</a><a class="btn second" href="https://wa.me/5524998837827" target="_blank">WhatsApp</a></div><div class="mark">✂<small>NA RÉGUA</small></div></section>
+<section class="card" id="precos"><h2>PREÇOS</h2><div class="prices">
+<div><h3>SIMPLES</h3><p>Máquina zero <b>A partir de R$ 19,99</b></p><p>Shaver <b>A partir de R$ 14,99</b></p><p>Navalhado <b>A partir de R$ 19,99</b></p><p>Pezinho <b>A partir de R$ 14,99</b></p></div>
+<div><h3>SOBRANCELHA</h3><p>A partir de <b>R$ 19,90</b></p><h3>PIGMENTAÇÃO</h3><p>A partir de <b>R$ 19,90</b></p></div>
+<div><h3>BARBA</h3><p>Comum <b>A partir de R$ 24,90</b></p><p>Corte barba <b>A partir de R$ 19,90</b></p><p>Barboterapia <b>A partir de R$ 49,90</b></p></div>
+<div class="wide"><h3>ARTE CORTE</h3><p>Tesoura completa <b>A partir de R$ 49,90</b></p><p>Degrade <b>A partir de R$ 39,90</b></p><p>Corte simples <b>A partir de R$ 29,90</b></p><p>Disfarçado + Tesoura <b>A partir de R$ 49,90</b></p></div>
+</div></section>
+<section class="card" id="horarios"><h2>HORÁRIOS 🕰️</h2><div class="schedule">
+<p><b>Segunda</b><span>08:00–12:00 · 15:40–19:30</span></p>
+<p><b>Terça</b><span>08:00–12:00 · 15:40–20:00</span></p>
+<p><b>Quarta</b><span>08:00–12:00 · 15:40–20:00</span></p>
+<p><b>Quinta</b><span>07:30–12:00 · 15:40–20:00</span></p>
+<p><b>Sexta</b><span>07:00–12:00 · 15:40–20:00</span></p>
+<p><b>Sábado</b><span>07:30–12:00 · 15:00–19:00</span></p>
+<p><b>Domingo</b><span>Somente Agendamento 📝</span></p>
+</div><div class="hours">HORAS DE FUNCIONAMENTO<br><strong>07h às 11:30 · 15:30 às 20h 🕰️</strong></div></section>
+<section class="card" id="agendamento"><h2>AGENDAMENTO</h2><form id="bookingForm"><label>Nome *<input id="customerName" required></label><label>WhatsApp *<input id="whatsapp" required inputmode="tel"></label><label>E-mail<input id="customerEmail" type="email"></label><label>Corte *<select id="service" required><option value="">Selecione</option><option value="masculino">Masculino</option><option value="feminino">Feminino</option></select></label><label>Data *<input id="appointmentDate" type="date" required></label><div id="sundayNotice" class="notice hidden"><b>Domingo: agendamento mediante pagamento antecipado 📝</b><a id="whatsappButton" class="btn" target="_blank">Falar no WhatsApp</a></div><label id="timeContainer">Horário *<select id="appointmentTime" required><option>Escolha uma data primeiro</option></select></label><button class="btn">Confirmar agendamento</button><p id="bookingMessage"></p></form></section></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script></body></html>
